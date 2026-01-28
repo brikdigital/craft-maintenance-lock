@@ -1,0 +1,15 @@
+{% extends "_layouts/message" %}
+{% do view.registerAssetBundle('craft\\web\\assets\\cp\\CpAsset') %}
+{% set title = "Maintenance Ongoing"|t('site-module') %}
+
+{% block message %}
+    <h2>{{ title }}</h2>
+    <p>{{ "The system is undergoing maintenance."|t('site-module') }}</p>
+{% endblock %}
+
+{#{% extends "_layouts/cp.twig" %}#}
+{#{% set title = "Page Title"|t('plugin-handle') %}#}
+
+{#{% block content %}#}
+{#    <p>Page content goes here</p>#}
+{#{% endblock %}#}

@@ -1,0 +1,49 @@
+{
+	"name": "brikdigital/craft-maintenance-lock",
+	"description": "Locks down the control panel during maintenance.",
+	"type": "craft-plugin",
+	"version": "5.0.0",
+	"keywords": [
+		"craft",
+		"cms",
+		"craftcms",
+		"craft-plugin"
+	],
+	"support": {
+		"issues": "https://github.com/brikdigital/craft-maintenance-lock/issues?state=open",
+		"source": "https://github.com/brikdigital/craft-maintenance-lock",
+		"rss": "https://github.com/brikdigital/craft-maintenance-lock/commits/v2.atom"
+	},
+	"license": "MPL-2.0",
+	"authors": [
+		{
+			"name": "Alyxia Sother",
+			"homepage": "https://alyxia.dev"
+		},
+		{
+			"name": "Brik.digital",
+			"homepage": "https://brik.digital"
+		}
+	],
+	"require": {
+		"php": "^8.2",
+		"craftcms/cms": "^5.8.0"
+	},
+	"autoload": {
+		"psr-4": {
+			"brikdigital\\maintenancelock\\": "src/"
+		}
+	},
+	"extra": {
+		"name": "Maintenance Lock",
+		"handle": "maintenance-lock",
+		"developer": "Brik.digital",
+		"class": "brikdigital\\maintenancelock\\MaintenanceLock"
+	},
+	"config": {
+		"allow-plugins": {
+			"yiisoft/yii2-composer": true,
+			"craftcms/plugin-installer": true
+		}
+	}
+}
