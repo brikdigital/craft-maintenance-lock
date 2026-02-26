@@ -2,7 +2,7 @@
 	"name": "brikdigital/craft-maintenance-lock",
 	"description": "Locks down the control panel during maintenance.",
 	"type": "craft-plugin",
-	"version": "5.0.0",
+	"version": "5.1.0",
 	"keywords": [
 		"craft",
 		"cms",
